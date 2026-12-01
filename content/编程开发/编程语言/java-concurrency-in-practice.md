@@ -2,12 +2,13 @@
 publish: true
 title: 「Java并发编程实战」学习笔记
 created: 2022-01-30 17:11:29
-modified: 2026-11-25T13:15:59.008Z
-published: 2026-11-25T13:15:59.008Z
+modified: 2026-12-01T09:10:58.052Z
+published: 2026-12-01T09:10:58.052Z
 tags:
 source:
   - https://book.douban.com/subject/10484692/
   - https://tuonioooo-notebook.gitbook.io/performance-optimization
+  - https://javaguide.cn/home.html
 ---
 
 [多线程系列目录](https://www.jianshu.com/p/8c16aeea7e1a)

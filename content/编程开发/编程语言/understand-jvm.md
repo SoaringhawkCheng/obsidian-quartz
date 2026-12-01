@@ -2,11 +2,12 @@
 publish: true
 title: 「深入理解Java虚拟机」学习笔记
 created: 2021-11-24 23:53:35
-modified: 2026-11-25T14:01:14.040Z
-published: 2026-11-25T14:01:14.040Z
+modified: 2026-12-01T09:11:24.729Z
+published: 2026-12-01T09:11:24.729Z
 tags:
 source:
   - https://book.douban.com/subject/24722612/
+  - https://javaguide.cn/home.html
 ---
 
 [思维导图](https://github.com/SoaringhawkCheng/blog/blob/master/source/_posts/understand-jvm/mind2.png?raw=true)

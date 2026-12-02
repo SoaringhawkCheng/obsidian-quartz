@@ -1,9 +1,9 @@
 ---
 publish: true
-title: 「MySQL是怎样使用的&运行的&运维内参」学习笔记
+title: 「MySQL是怎样使用的&运行的」学习笔记
 created: 2023-01-12 15:44:50
-modified: 2026-12-02T14:38:01.127Z
-published: 2026-12-02T14:38:01.127Z
+modified: 2026-12-02T14:40:50.984Z
+published: 2026-12-02T14:40:50.984Z
 tags:
 source:
   - https://book.douban.com/subject/35670862/
